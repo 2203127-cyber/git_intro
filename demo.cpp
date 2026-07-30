@@ -33,6 +33,6 @@ int main()
     }
 
     dfs(1); // start from node 1
-
+    dfs(2);
     return 0;
 }
