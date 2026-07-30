@@ -32,7 +32,7 @@ int main()
         adj[v].push_back(u); // remove if directed
     }
 
-    dfs(1); // start from node 1
-
+    dfs(2); // start from node 1
+    // ami ekhon new branch e
     return 0;
 }
