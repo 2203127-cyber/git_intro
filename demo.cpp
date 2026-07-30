@@ -32,12 +32,10 @@ int main()
         adj[v].push_back(u); // remove if directed
     }
 
-<<<<<<< HEAD
-    dfs(1); // start from node 1
+
+    dfs(1); 
     dfs(2);
-    == == == =
-                 dfs(2); // start from node 1
-    // ami ekhon new branch e
->>>>>>> newbrance
+    
+ 
     return 0;
 }
